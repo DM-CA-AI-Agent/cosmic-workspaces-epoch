@@ -22,8 +22,8 @@ cosmic-protocols = { git = "https://github.com/pop-os/cosmic-protocols", default
 env_logger = "0.11.9"
 freedesktop-desktop-entry = "0.8.4"
 futures = "0.3"
-gpui = { git = "https://github.com/DM-CA-AI-Agent/gpui", rev = "9e6edc85580d2283d5ae7ed4c9aabef983fc7bc3" }
-gpui_platform = { git = "https://github.com/DM-CA-AI-Agent/gpui", rev = "9e6edc85580d2283d5ae7ed4c9aabef983fc7bc3", features = [
+gpui = { git = "https://github.com/DM-CA-AI-Agent/gpui", rev = "9ad5df74c1f58dd61690dad599a6ca1905c51f5d" }
+gpui_platform = { git = "https://github.com/DM-CA-AI-Agent/gpui", rev = "9ad5df74c1f58dd61690dad599a6ca1905c51f5d", features = [
     "font-kit",
     "wayland",
 ] }
