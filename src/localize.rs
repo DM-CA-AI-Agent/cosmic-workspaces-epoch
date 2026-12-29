@@ -31,8 +31,11 @@ macro_rules! fl {
     }};
 }
 
-// Get the `Localizer` to be used for localizing this library.
-#[must_use]
-pub fn localizer() -> Box<dyn Localizer> {
-    Box::from(DefaultLocalizer::new(&*LANGUAGE_LOADER, &Localizations))
+/// Chooses the user's languages.
+pub fn localize() {
+    let localizer = DefaultLocalizer::new(&*LANGUAGE_LOADER, &Localizations);
+    let requested = i18n_embed::DesktopLanguageRequester::requested_languages();
+    if let Err(error) = localizer.select(&requested) {
+        log::error!("error while loading fluent localizations: {error}");
+    }
 }

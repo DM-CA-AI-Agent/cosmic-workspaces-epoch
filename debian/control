@@ -12,6 +12,7 @@ Build-Depends:
   libinput-dev,
   libudev-dev,
   libxkbcommon-dev,
+  libfontconfig-dev,
   libwayland-dev,
   pkg-config,
 Standards-Version: 4.3.0
